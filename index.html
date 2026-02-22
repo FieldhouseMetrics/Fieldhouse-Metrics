@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fieldhouse Metrics</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Georgia, serif; background: #fff; color: #121212; line-height: 1.6; }
+        
+        .masthead { border-top: 4px solid #000; border-bottom: 1px solid #121212; padding: 30px 0; background: #fff; }
+        .masthead-inner { max-width: 1100px; margin: 0 auto; padding: 0 20px; text-align: center; }
+        .site-title { font-family: 'Times New Roman', Times, serif; font-size: 4em; font-weight: 700; color: #121212; margin-bottom: 5px; }
+        .logo-image { max-width: 400px; height: auto; margin: 0 auto; display: block; }
+        .site-tagline { font-size: 0.9em; color: #666; font-style: italic; margin-top: 15px; }
+        .date-line { font-family: Arial, sans-serif; font-size: 0.75em; color: #666; margin-top: 10px; text-transform: uppercase; }
+        
+        .nav { border-bottom: 1px solid #e2e2e2; position: sticky; top: 0; background: #fff; z-index: 100; }
+        .nav-inner { max-width: 1100px; margin: 0 auto; padding: 0 20px; display: flex; gap: 25px; justify-content: center; flex-wrap: wrap; }
+        .nav-link { font-family: Arial, sans-serif; font-size: 0.75em; font-weight: 600; text-transform: uppercase; color: #121212; text-decoration: none; padding: 12px 0; border-bottom: 2px solid transparent; }
+        .nav-link:hover { border-bottom-color: #121212; }
+        
+        .container { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
+        .lead-story { border-bottom: 1px solid #e2e2e2; padding-bottom: 40px; margin-bottom: 60px; }
+        .story-category { font-family: Arial, sans-serif; font-size: 0.7em; font-weight: 700; text-transform: uppercase; color: #000; margin-bottom: 12px; }
+        .lead-headline { font-size: 2.8em; font-weight: 700; line-height: 1.1; margin-bottom: 15px; }
+        .lead-headline a { color: #121212; text-decoration: none; }
+        .lead-headline a:hover { color: #666; }
+        .lead-summary { font-size: 1.15em; line-height: 1.6; color: #333; margin-bottom: 20px; }
+        .story-meta { font-family: Arial, sans-serif; font-size: 0.8em; color: #666; margin-bottom: 25px; }
+        .read-more { font-family: Arial, sans-serif; font-size: 0.85em; font-weight: 600; color: #326891; text-decoration: none; border-bottom: 1px solid #326891; }
+        .read-more:hover { color: #121212; border-bottom-color: #121212; }
+        
+        .preview-container { margin: 30px 0; border: 1px solid #e2e2e2; border-radius: 4px; overflow: hidden; background: #000; }
+        .portal-preview { width: 100%; height: 600px; border: none; display: block; }
+        
+        .about-section { padding-bottom: 40px; }
+        .about-section h2 { font-size: 2.2em; font-weight: 700; margin-bottom: 20px; }
+        .about-section p { font-size: 1.05em; line-height: 1.7; color: #333; margin-bottom: 15px; }
+        
+        .footer { border-top: 4px double #e2e2e2; padding: 40px 20px; margin-top: 60px; background: #fafafa; text-align: center; }
+        .footer-logo { max-width: 200px; height: auto; margin: 0 auto 20px; }
+        .footer-links { display: flex; gap: 20px; justify-content: center; margin-bottom: 20px; }
+        .footer-link { font-family: Arial, sans-serif; font-size: 0.8em; color: #666; text-decoration: none; }
+        .footer-link:hover { color: #121212; }
+        .footer-credit { font-family: Arial, sans-serif; font-size: 0.75em; color: #999; }
+        
+        @media (max-width: 768px) {
+            .site-title { font-size: 2.5em; }
+            .logo-image { max-width: 280px; }
+            .lead-headline { font-size: 2em; }
+            .portal-preview { height: 400px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="masthead">
+        <div class="masthead-inner">
+            <h1 class="site-title">Fieldhouse Metrics</h1>
+            <p class="site-tagline">College Sports Analytics</p>
+            <p class="date-line">Saturday, February 21, 2026</p>
+        </div>
+    </div>
+    
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-link">Football</a>
+            <a href="#" class="nav-link">Basketball</a>
+            <a href="#" class="nav-link">Baseball</a>
+            <a href="#" class="nav-link">Transfer Portal</a>
+            <a href="#" class="nav-link">Recruiting</a>
+            <a href="#" class="nav-link">Rankings</a>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <article class="lead-story">
+            <div class="story-category">Transfer Portal Analysis</div>
+            <h2 class="lead-headline">
+                <a href="portal-winners.html">Notre Dame, Miami Lead 2026 Transfer Portal Winners</a>
+            </h2>
+            <p class="lead-summary">
+                An analysis of 247Sports composite ratings reveals which programs gained the most through the transfer portal. Notre Dame topped the rankings with a +0.0554 rating differential, while Indiana's 15 net transfers ranked third nationally.
+            </p>
+            <p class="story-meta">By Fieldhouse Metrics • Updated Feb. 21, 2026</p>
+            
+            <!-- Embedded Preview -->
+            <div class="preview-container">
+                <iframe src="portal-winners.html" class="portal-preview" title="Transfer Portal Winners Preview"></iframe>
+            </div>
+            
+            <a href="portal-winners.html" class="read-more">View Full Interactive Dashboard →</a>
+        </article>
+        
+        <article class="about-section">
+            <div class="story-category">About</div>
+            <h2>College Sports Analytics</h2>
+            <p>
+                Fieldhouse Metrics analyzes college athletics data from PFF, 247Sports, and the College Football Data API. We uncover trends and insights through advanced statistical analysis and interactive visualizations.
+            </p>
+            <p>
+                Every ranking is backed by data. Every insight is reproducible. Every visualization is interactive.
+            </p>
+        </article>
+    </div>
+    
+    <footer class="footer">
+        <h2 style="font-family: 'Times New Roman', Times, serif; font-size: 1.8em; margin-bottom: 20px;">Fieldhouse Metrics</h2>
+        <div class="footer-links">
+            <a href="https://instagram.com/fieldhousemetrics" class="footer-link">Instagram</a>
+            <a href="https://twitter.com/fieldhousemetrics" class="footer-link">Twitter</a>
+            <a href="https://github.com/FieldhouseMetrics" class="footer-link">GitHub</a>
+        </div>
+        <p class="footer-credit">
+            Data sources: PFF, 247Sports, College Football Data API<br>
+            © 2026 Fieldhouse Metrics
+        </p>
+    </footer>
+</body>
+</html>
